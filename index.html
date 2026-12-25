@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      try {
+        const saved = localStorage.getItem('portfolio-theme');
+        document.documentElement.dataset.theme = saved === 'dark' || saved === 'light' ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch { document.documentElement.dataset.theme = 'light'; }
+    </script>
+    <meta name="description" content="Khawla Fouzaii combines software engineering, digital marketing and digital management with a focus on digital transformation." />
+    <meta name="theme-color" content="#f8f6f2" />
+    <meta property="og:title" content="Khawla Fouzaii | Digital Portfolio" />
+    <meta property="og:description" content="Software engineering, digital marketing and digital management for digital transformation. Explore Khawla's projects and expertise." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/khawla-portfolio-site/favicon/khawla-mark.svg" />
+    <title>Khawla Fouzaii | Digital Portfolio</title>
+    <script type="module" crossorigin src="/khawla-portfolio-site/assets/index-DE0qLnRL.js"></script>
+    <link rel="stylesheet" crossorigin href="/khawla-portfolio-site/assets/index-BvtLbo_c.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

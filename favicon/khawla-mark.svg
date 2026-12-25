@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#702b38"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#e8c5cc" stroke-width="1"/>
+  <text x="30" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="32" letter-spacing="-3" fill="#f8f6f2">KF</text>
+  <circle cx="51" cy="44" r="2" fill="#e8c5cc"/>
+</svg>
